@@ -36,6 +36,7 @@
     "chat.unifiedAgentsBar.enabled": true,
     "chat.useNestedAgentsMdFiles": true,
     "chat.viewProgressBadge.enabled": true,
+    "claudeCode.hideOnboarding": true,
     "cSpell.advanced.feature.useReferenceProviderWithRename": true,
     "cSpell.autocorrect": true,
     "cSpell.autoFormatConfigFile": true,
@@ -292,13 +293,13 @@
         "https://getcomposer.org": true,
         "https://json-schema.org/": true,
         "https://json.schemastore.org/": true,
+        "https://models.dev/model-schema.json": true,
+        "https://opencode.ai/config.json": true,
         "https://raw.githubusercontent.com/devcontainers/spec/": true,
         "https://raw.githubusercontent.com/JanDeDobbeleer/oh-my-posh/": true,
         "https://raw.githubusercontent.com/microsoft/vscode/": true,
         "https://schemastore.azurewebsites.net/": true,
-        "https://www.schemastore.org/": true,
-        "https://opencode.ai/config.json": true,
-        "https://models.dev/model-schema.json": true
+        "https://www.schemastore.org/": true
     },
     "Laravel.pint.runOnSave": true,
     "Laravel.showErrorPopups": true,
@@ -480,6 +481,7 @@
         "node_modules/**": true,
         "vendor/**": true
     },
+    "workbench.secondarySideBar.defaultVisibility": "visible",
     "workbench.secondarySideBar.showLabels": false,
     "workbench.view.alwaysShowHeaderActions": true,
     "yaml.disableDefaultProperties": true,
@@ -490,6 +492,5 @@
         "**/.gitea/workflows/*.yaml",
         "**/.forgejo/workflows/*.yml",
         "**/.forgejo/workflows/*.yaml"
-    ],
-    "claudeCode.hideOnboarding": true
+    ]
 }
