@@ -4,3 +4,9 @@ Host *
 
 Host ubuntu-us-east
 	HostName 66.175.212.50
+
+Host direct
+	HostName 152.53.241.9
+
+Host xml-master-node-2
+	HostName 159.195.14.109
