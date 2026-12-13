@@ -167,9 +167,6 @@
     "git.autofetch": "all",
     "git.autoStash": true,
     "git.blame.editorDecoration.enabled": true,
-    "git.branchProtection": [
-        "main"
-    ],
     "git.branchValidationRegex": "^(feature|fix|hotfix|refactor|chore|docs|test|release)/(?:[0-9]+-)?[a-z0-9]+(?:-[a-z0-9]+)*$",
     "git.defaultCloneDirectory": "~/Codespace",
     "git.diagnosticsCommitHook.enabled": true,
