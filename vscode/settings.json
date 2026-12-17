@@ -168,6 +168,7 @@
     "git.autoStash": true,
     "git.blame.editorDecoration.enabled": true,
     "git.branchValidationRegex": "^(feature|fix|hotfix|refactor|chore|docs|test|release)/(?:[0-9]+-)?[a-z0-9]+(?:-[a-z0-9]+)*$",
+    "git.confirmSync": false,
     "git.defaultCloneDirectory": "~/Codespace",
     "git.diagnosticsCommitHook.enabled": true,
     "git.enableSmartCommit": true,
@@ -200,11 +201,6 @@
     "github.copilot.chat.claudeOpus5Prompt.enabled": true,
     "github.copilot.chat.claudeSonnet5Prompt.enabled": true,
     "github.copilot.chat.codesearch.enabled": true,
-    "github.copilot.chat.commitMessageGeneration.instructions": [
-        {
-            "text": "Follow the Conventional Commits 1.0.0 spec. Format: <type>(<optional scope>): <description>. Allowed types: feat, fix, docs, style, refactor, perf, test, build, ci, chore, revert. Use lowercase, imperative mood (\"add\", not \"added\"), no trailing period, and keep the subject line under 72 characters. Add a body only if the change needs explanation, separated by a blank line and explaining why rather than what. Use a footer for BREAKING CHANGE: or issue references, and add ! after the type/scope for breaking changes."
-        }
-    ],
     "github.copilot.chat.exploreAgent.enabled": true,
     "github.copilot.chat.gemini3GetChangedFilesTool.enabled": true,
     "github.copilot.chat.geminiFlashPromptAdditions.enabled": true,
@@ -217,20 +213,10 @@
     "github.copilot.chat.newWorkspace.useContext7": true,
     "github.copilot.chat.notebook.enhancedNextEditSuggestions.enabled": true,
     "github.copilot.chat.notebook.followCellExecution.enabled": true,
-    "github.copilot.chat.pullRequestDescriptionGeneration.instructions": [
-        {
-            "text": "Write the PR title in Conventional Commits format: <type>(<optional scope>): <description>, lowercase, imperative, under 72 characters. For the description use these sections: ## Summary (1-3 sentences on what changed and why), ## Changes (concise bullet list of notable changes grouped logically), ## Testing (how it was verified, or 'Not tested' if unknown), ## Notes (breaking changes, migrations, config or env changes, follow-ups; omit if none). Link issues with 'Closes #123' when referenced. Be concise, do not list every file, and do not invent details not present in the diff or commits."
-        }
-    ],
     "github.copilot.chat.rateLimitAutoSwitchToAuto": true,
     "github.copilot.chat.responsesApi.promptCacheBreakpoint.enabled": true,
     "github.copilot.chat.responsesApi.promptCacheKey.enabled": true,
     "github.copilot.chat.responsesApiContextManagement.enabled": true,
-    "github.copilot.chat.reviewSelection.instructions": [
-        {
-            "text": "Review the selected code for correctness, security, performance, and maintainability. Prioritize real problems over style nitpicks. Check for: bugs and unhandled edge cases, missing input validation or authorization, SQL injection and mass assignment risks, N+1 queries and missing eager loading, missing error handling, and unclear naming or unnecessary complexity. For each issue, state the problem, why it matters, and a concrete fix with a short code snippet. Group findings by severity (critical, warning, suggestion). If the code looks fine, say so briefly instead of inventing issues."
-        }
-    ],
     "github.copilot.chat.scopeSelection": true,
     "github.copilot.chat.switchAgent.enabled": true,
     "github.copilot.completions.chat.enabled": true,
@@ -412,6 +398,12 @@
     "shellcheck.executablePath": "shellcheck",
     "shellcheck.useWorkspaceRootAsCwd": true,
     "tailwindCSS.emmetCompletions": true,
+    "tailwindCSS.experimental.classRegex": [
+        [
+            "@?class\\(([^)]*)\\)",
+            "[\"'`]([^\"'`]*)[\"'`]"
+        ]
+    ],
     "tailwindCSS.files.exclude": [
         "**/.git/**",
         "**/node_modules/**",
@@ -419,6 +411,7 @@
         "**/.svn/**",
         "**/vendor/**"
     ],
+    "tailwindCSS.lint.cssConflict": "error",
     "task.problemMatchers.neverPrompt": true,
     "task.quickOpen.skip": true,
     "terminal.integrated.copyOnSelection": true,
